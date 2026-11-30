@@ -1,7 +1,7 @@
 # Lumio Kettle
 
 Appli iPhone (React + Capacitor) : programme kettlebell progressif de 12 semaines,
-2 séances de ~40 min par semaine, pensé pour reprendre après une périostite.
+2 séances par semaine : 20 min le premier mois, puis de plus en plus longues jusqu'à 40 min. Pensé pour reprendre après une périostite.
 
 ## Ce qu'il y a dedans
 - **24 séances** (A = Force, B = Athlétique), en 3 blocs : Réadaptation (S1-4, zéro saut),
